@@ -6,9 +6,9 @@ Organized archive of labs, assignments, and coursework materials by semester.
 
 | Folder | Semester | Contents |
 | :--- | :--- | :--- |
-| [semester-05/](semester-05/) | Semester 05 | `TODO: add course folders` |
-| [semester-06/](semester-06/) | Semester 06 | `TODO: add course folders` |
-| [semester-07/](semester-07/) | Semester 07 | `TODO: add course folders` |
+| [semester-05/](semester-05/) | Semester 05 | Pending <!-- TODO: add course folders --> |
+| [semester-06/](semester-06/) | Semester 06 | Pending <!-- TODO: add course folders --> |
+| [semester-07/](semester-07/) | Semester 07 | Pending <!-- TODO: add course folders --> |
 
 ## Adding a New Course
 
